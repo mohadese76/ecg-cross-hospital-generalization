@@ -1,0 +1,35 @@
+# --- Data (large / not for version control) ---
+*.csv
+data/
+
+# --- Generated outputs ---
+*.png
+!screenshots/*.png
+*.pkl
+*.db
+final_results.txt
+generalization_project.db
+
+# --- Personal content drafts (not part of the project code) ---
+04_content/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Power BI ---
+*.pbix.bak
+~$*.pbix
